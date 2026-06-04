@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { LIB, buildResumeText, buildCoverLetterText, buildQAText, buildPrompt } from "@/lib/jobapp";
+import { LIB, buildResumeText, buildCoverLetterText, buildQAText, buildPrompt } from "@/lib/resumeLibrary";
 import { useApplications } from "@/lib/useApplications";
 import styles from "./page.module.css";
 

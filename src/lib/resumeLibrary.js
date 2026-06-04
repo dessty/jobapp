@@ -1,4 +1,4 @@
-// src/lib/resumeLibrary.js
+// src/lib/jobapp.js
 export const LIB = {
   contact: {
     name: "STEVE DELOR",
